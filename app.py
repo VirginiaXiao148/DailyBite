@@ -42,3 +42,25 @@ def erase_food():
     food = search_food()
     foods.remove(food)
 
+def main_menu():
+    show = True
+    while show:
+        print("1. Register food")
+        print("2. List food")
+        print("3. Search food")
+        print("4. Erase food")
+        print("5. Exit")
+        choice = input("What do you want to do?")
+        if choice.equals("1"):
+            register_food()
+        elif choice.equals("2"):
+            list_food()
+        elif choice.equals("3"):
+            show_food()
+        elif choice.equals("4"):
+            erase_food()
+        elif choice.equals("5"):
+            show = False
+    
+
+
